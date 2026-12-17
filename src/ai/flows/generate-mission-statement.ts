@@ -36,7 +36,12 @@ export type GenerateMissionStatementOutput = z.infer<
 export async function generateMissionStatement(
   input: GenerateMissionStatementInput
 ): Promise<GenerateMissionStatementOutput> {
-  return generateMissionStatementFlow(input);
+  try {
+    return await generateMissionStatementFlow(input);
+  } catch (error) {
+    console.error('Failed to generate mission statement:', error);
+    throw error;
+  }
 }
 
 const prompt = ai.definePrompt({
@@ -61,7 +66,15 @@ const generateMissionStatementFlow = ai.defineFlow(
     outputSchema: GenerateMissionStatementOutputSchema,
   },
   async input => {
-    const {output} = await prompt(input);
-    return output!;
+    try {
+      const {output} = await prompt(input);
+      if (!output) {
+        throw new Error('Model produced no output for mission statement');
+      }
+      return output;
+    } catch (error) {
+      console.error('Error in generateMissionStatementFlow execution:', error);
+      throw error;
+    }
   }
 );
