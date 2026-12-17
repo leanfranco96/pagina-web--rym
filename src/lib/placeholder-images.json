@@ -1,0 +1,76 @@
+{
+  "placeholderImages": [
+    {
+      "id": "service-pasajeros-1",
+      "description": "Un colectivo de RyM en la ruta.",
+      "imageUrl": "https://i.imgur.com/566xx8r.jpeg",
+      "imageHint": "bus travel"
+    },
+    {
+      "id": "service-pasajeros-3",
+      "description": "Interior de un colectivo, mostrando el espacio para encomiendas.",
+      "imageUrl": "https://i.imgur.com/fxDjORO.jpeg",
+      "imageHint": "bus interior"
+    },
+    {
+      "id": "service-especiales-1",
+      "description": "Otro modelo de colectivo de RyM listo para un viaje especial.",
+      "imageUrl": "https://i.imgur.com/8D9t0bK.jpeg",
+      "imageHint": "charter bus"
+    },
+    {
+      "id": "carousel-2",
+      "description": "Otro modelo de colectivo de RyM listo para un viaje especial.",
+      "imageUrl": "https://i.imgur.com/LgZ5T7B.jpeg",
+      "imageHint": "charter bus"
+    },
+    {
+      "id": "carousel-3",
+      "description": "Interior de un colectivo, mostrando el espacio para encomiendas.",
+      "imageUrl": "https://i.imgur.com/bMQ8SZC.jpeg",
+      "imageHint": "bus interior"
+    },
+    {
+      "id": "mechanical-assistance-1",
+      "description": "Camión de auxilio mecánico en la ruta.",
+      "imageUrl": "https://i.imgur.com/Q5fhbin.jpeg",
+      "imageHint": "tow truck road"
+    },
+    {
+      "id": "mechanical-assistance-2",
+      "description": "Mecánico trabajando en un motor.",
+      "imageUrl": "https://i.imgur.com/E7XbpC8.jpeg",
+      "imageHint": "mechanic engine"
+    },
+    {
+      "id": "mechanical-assistance-3",
+      "description": "Herramientas de mecánica.",
+      "imageUrl": "https://i.imgur.com/GYk7ypC.jpeg",
+      "imageHint": "mechanic tools"
+    },
+    {
+      "id": "mechanical-assistance-4",
+      "description": "Grúa remolcando un vehículo.",
+      "imageUrl": "https://i.imgur.com/M6816w2.jpeg",
+      "imageHint": "towing vehicle"
+    },
+    {
+      "id": "package-delivery-1",
+      "description": "Persona entregando un paquete.",
+      "imageUrl": "https://i.imgur.com/NOEuOkN.jpeg",
+      "imageHint": "package delivery"
+    },
+    {
+      "id": "package-delivery-2",
+      "description": "Paquetes listos para ser enviados.",
+      "imageUrl": "https://i.imgur.com/Pj4wwn9.jpeg",
+      "imageHint": "packages shipping"
+    },
+    {
+      "id": "package-delivery-3",
+      "description": "Interior de un depósito de paquetería.",
+      "imageUrl": "https://i.imgur.com/jZNAzrJ.jpeg",
+      "imageHint": "warehouse packages"
+    }
+  ]
+}
